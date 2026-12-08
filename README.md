@@ -29,4 +29,4 @@ Styles: `src/base.css` (supplied) and `src/styles/app.css` (mobile-first).
 `vite.config.js`: the supplied plugin's `mount` returned the middleware app, which Vite treats as a post-hook in `vite preview` and crashes (`Cannot read properties of undefined (reading 'url')`). It now returns nothing. The API validation file is untouched.
 
 ## Deployment (Vercel)
-`vercel.json` is supplied (Vite framework, `npm run build`, `dist`). `api/register.js` deploys as a Node function. Deploy from this directory with an authorized Vercel account. **Not yet deployed — see COMPLETION_NOTE.txt.**
+`vercel.json` is supplied (Vite framework, `npm run build`, `dist`). `api/register.js` deploys as a Node function. Deploy from this directory with an authorized Vercel account. Live preview: <https://carreer-clarity-workshop-landing-pa.vercel.app/>(deployed from this GitHub repository through Vercel).
